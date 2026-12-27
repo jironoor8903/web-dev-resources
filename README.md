@@ -60,6 +60,7 @@ This repository is a compilation of links to help developers build their web app
 ## Backend tools
 | Name | Link | Description |
 | ---- | ---- | ----------- |
+| BestJSON | https://bestjson.com/ | Format and validate saved JSON API responses locally in the browser without an account. |
 | Postman | https://www.postman.com | Platform for API development. |
 | JSON-server | https://github.com/typicode/json-server | Tool to quickly create a fake REST API with zero coding. |
 | Axios | https://github.com/axios/axios | Promise-based HTTP client for the browser and Node.js. |
